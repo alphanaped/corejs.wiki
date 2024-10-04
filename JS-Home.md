@@ -4,3 +4,8 @@ Welcome to the corejs wiki!
 
 #### method 
 function in js object is called method
+#### ways to define method in Object
+`const user = {
+                 
+
+`
